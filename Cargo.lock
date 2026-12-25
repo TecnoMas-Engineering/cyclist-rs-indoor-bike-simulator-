@@ -1139,6 +1139,27 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f27ae1dd37df86211c42e150270f82743308803d90a6f6e6651cd730d5e1732f"
 
 [[package]]
+name = "cyclist-rs"
+version = "0.9.0"
+dependencies = [
+ "anyhow",
+ "btleplug",
+ "chrono",
+ "eframe",
+ "futures",
+ "gpx",
+ "image",
+ "rfd",
+ "rusb",
+ "serde",
+ "serde_json",
+ "tokio",
+ "uuid",
+ "walkers",
+ "zip",
+]
+
+[[package]]
 name = "dashmap"
 version = "6.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4467,27 +4488,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cfcb3a22ef46e85b45de6ee7e79d063319ebb6594faafcf1c225ea92ab6e9b92"
 dependencies = [
  "semver",
-]
-
-[[package]]
-name = "rustcyclist"
-version = "0.9.0"
-dependencies = [
- "anyhow",
- "btleplug",
- "chrono",
- "eframe",
- "futures",
- "gpx",
- "image",
- "rfd",
- "rusb",
- "serde",
- "serde_json",
- "tokio",
- "uuid",
- "walkers",
- "zip",
 ]
 
 [[package]]
