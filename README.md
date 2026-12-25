@@ -129,29 +129,7 @@ From the pause menu you can export the ride to **TCX**.
 
 FIT files are converted to GPX with `gpsbabel`.
 
-### `.rcx` format
 
-An `.rcx` file is a ZIP archive that contains:
-
-| File | Content |
-|---|---|
-| `route.gpx` | track with elevation |
-| `video.<ext>` | video (stored uncompressed inside the ZIP) |
-| `meta.json` | metadata |
-
-Example `meta.json`:
-
-```json
-{
-  "format_version": 1,
-  "name": "Passo Pordoi",
-  "video_file": "video.mp4",
-  "video_start_km": 0.0,
-  "video_end_km": null,
-  "free": true,
-  "price": null
-}
-```
 
 ### Custom workouts
 
