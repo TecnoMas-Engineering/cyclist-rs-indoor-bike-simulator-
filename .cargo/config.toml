@@ -1,0 +1,7 @@
+# Windows MSVC: runtime C statico, niente "Visual C++ Redistributable" da installare.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+# Windows da Linux (mingw): libgcc/libstdc++ statiche, niente DLL di MinGW.
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-C", "target-feature=+crt-static", "-C", "link-args=-static-libgcc"]

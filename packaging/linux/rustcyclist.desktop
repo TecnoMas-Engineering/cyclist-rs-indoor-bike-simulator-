@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Cyclist-rs
+GenericName=Simulatore bici
+Comment=Simulatore per rulli interattivi con video dei percorsi
+Exec=rustcyclist
+Icon=rustcyclist
+Terminal=false
+Categories=Game;Sports;
+Keywords=bike;trainer;cycling;rullo;bici;

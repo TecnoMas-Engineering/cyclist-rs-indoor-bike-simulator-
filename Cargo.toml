@@ -1,0 +1,65 @@
+[package]
+name = "rustcyclist"
+version = "0.9.0"
+edition = "2021"
+authors = ["Riccardo Masiero - TecnoMas Engineering <tecnomas.engineering@gmail.com>"]
+description = "Open-source indoor cycling simulator: route video, smart trainer control (ERG & slope) via Bluetooth FTMS and ANT+ FE-C, structured workouts, TCX export"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/tecnomas-engineering/cyclist-rs-racing-bike-simulator-"
+homepage = "https://github.com/tecnomas-engineering/cyclist-rs-racing-bike-simulator-"
+readme = "README.md"
+keywords = ["cycling", "smart-trainer", "ftms", "ant-plus", "simulator"]
+categories = ["simulation", "games"]
+
+[dependencies]
+anyhow = "1"
+btleplug = "0.13"
+chrono = "0.4"
+eframe = "0.37"
+futures = "0.3"
+gpx = "0.10"
+image = "0.25"
+rfd = "0.18"
+rusb = "0.9"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+uuid = "1"
+walkers = "=0.64.0"
+zip = "2"
+
+# libusb compilata dentro l'eseguibile su Windows: niente libusb-1.0.dll.
+[target.'cfg(windows)'.dependencies]
+rusb = { version = "0.9", features = ["vendored"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+
+# ---- Pacchetto .deb (cargo install cargo-deb ; cargo deb) -------------------
+[package.metadata.deb]
+name = "rustcyclist"
+maintainer = "Masiero Riccardo <tecnomas.engineering@gmail.com>"
+copyright = "2026, TecnoMas Engineering"
+# testo completo della GPL nel file /usr/share/doc/rustcyclist/copyright
+license-file = ["LICENSE", "0"]
+extended-description = """\
+Simulatore per rulli da bici: video dei percorsi sincronizzato con il GPX, \
+controllo della pendenza e modalita' ERG, rulli e sensori Bluetooth LE e ANT+, \
+allenamenti strutturati, esportazione TCX."""
+section = "games"
+priority = "optional"
+# $auto aggiunge le librerie collegate (libdbus-1-3, libusb-1.0-0, libudev1, ...)
+depends = "$auto, ffmpeg, bluez, libgl1 | libegl1, libxkbcommon0, libwayland-client0 | libx11-6, xdg-desktop-portal"
+recommends = "gpsbabel, xdg-desktop-portal-kde | xdg-desktop-portal-gtk"
+maintainer-scripts = "packaging/linux/"
+assets = [
+    ["target/release/rustcyclist", "usr/bin/", "755"],
+    ["packaging/linux/rustcyclist.desktop", "usr/share/applications/", "644"],
+    ["assets/icon.png", "usr/share/icons/hicolor/256x256/apps/rustcyclist.png", "644"],
+    ["packaging/linux/99-cyclist-ant.rules", "usr/lib/udev/rules.d/", "644"],
+    ["README.md", "usr/share/doc/rustcyclist/", "644"],
+    # percorsi inclusi (Passo Pordoi, Salita del Serra da Calci, ...)
+    ["packaging/routes/*.rcx", "usr/share/rustcyclist/routes/", "644"],
+]
