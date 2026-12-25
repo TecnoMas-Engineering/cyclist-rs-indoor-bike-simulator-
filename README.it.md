@@ -42,14 +42,14 @@ Simulatore di ciclismo indoor open source scritto in Rust. Pedala su percorsi re
 Scarica il pacchetto `.deb` dalla pagina [Releases](https://github.com/tecnomas-engineering/cyclist-rs-racing-bike-simulator-/releases) e installalo:
 
 ```bash
-sudo apt install ./rustcyclist_*_amd64.deb
+sudo apt install ./cyclist-rs_*_amd64.deb
 ```
 
 `apt` installa anche tutto quello che serve al programma: `ffmpeg`, `bluez`, le librerie grafiche e (come pacchetto consigliato) `gpsbabel`.
 
 Il pacchetto installa anche una **regola udev**, così la chiavetta ANT+ funziona senza root. Dopo l'installazione scollega la chiavetta e ricollegala.
 
-Avvia **Cyclist-rs** dal menu delle applicazioni, oppure dal terminale con `rustcyclist`.
+Avvia **Cyclist-rs** dal menu delle applicazioni, oppure dal terminale con `cyclist-rs`.
 
 ### Windows (sperimentale)
 
@@ -168,7 +168,7 @@ I tuoi allenamenti vengono salvati come file JSON, quindi puoi copiarli come bac
 | Configurazione e profilo | `~/.local/share/cyclist-rs/` | `%APPDATA%\cyclist-rs\` |
 | I tuoi percorsi | `~/.local/share/cyclist-rs/routes/` | `%APPDATA%\cyclist-rs\routes\` |
 | I tuoi allenamenti | `~/.local/share/cyclist-rs/workouts/` | `%APPDATA%\cyclist-rs\workouts\` |
-| Percorsi inclusi (sola lettura) | `/usr/share/rustcyclist/routes/` | `<cartella di installazione>\routes\` |
+| Percorsi inclusi (sola lettura) | `/usr/share/cyclist-rs/routes/` | `<cartella di installazione>\routes\` |
 
 Su Linux, se è impostata, viene usata la variabile `XDG_DATA_HOME`.
 
@@ -195,7 +195,7 @@ Per creare il pacchetto `.deb`:
 
 ```bash
 cargo install cargo-deb
-cargo deb        # -> target/debian/rustcyclist_<versione>_amd64.deb
+cargo deb        # -> target/debian/cyclist-rs_<versione>_amd64.deb
 ```
 
 I file `.rcx` messi in `packaging/routes/` vengono inclusi nel pacchetto.
@@ -209,7 +209,7 @@ I file `.rcx` messi in `packaging/routes/` vengono inclusi nel pacchetto.
    cargo build --release --target x86_64-pc-windows-msvc
    ```
 
-3. Per avviare il programma, `ffmpeg.exe` e `ffprobe.exe` devono stare accanto a `rustcyclist.exe` oppure nel `PATH`. `gpsbabel.exe` serve solo per importare i file FIT.
+3. Per avviare il programma, `ffmpeg.exe` e `ffprobe.exe` devono stare accanto a `cyclist-rs.exe` oppure nel `PATH`. `gpsbabel.exe` serve solo per importare i file FIT.
 
 Per creare l'installer con [Inno Setup 6](https://jrsoftware.org/isinfo.php), prepara prima la cartella `packaging\windows\deps\`:
 
@@ -222,7 +222,7 @@ Per creare l'installer con [Inno Setup 6](https://jrsoftware.org/isinfo.php), pr
 Poi esegui:
 
 ```powershell
-ISCC packaging\windows\rustcyclist.iss   # -> target\installer\Cyclist-rs-<versione>-setup.exe
+ISCC packaging\windows\cyclist-rs.iss   # -> target\installer\Cyclist-rs-<versione>-setup.exe
 ```
 
 Vedi anche [`LEGGIMI-pacchetti.md`](LEGGIMI-pacchetti.md).

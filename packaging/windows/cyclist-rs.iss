@@ -1,8 +1,8 @@
-; Installer Windows di Cyclist-rs (Inno Setup 6): ISCC packaging\windows\rustcyclist.iss
+; Installer Windows di Cyclist-rs (Inno Setup 6): ISCC packaging\windows\cyclist-rs.iss
 ; Prima di compilarlo prepara la cartella packaging\windows\deps\ (vedi LEGGIMI-pacchetti.md).
 
 #define AppName "Cyclist-rs"
-#define AppExe "rustcyclist.exe"
+#define AppExe "cyclist-rs.exe"
 #define AppVersion "0.5.0"
 #define Root "..\.."
 

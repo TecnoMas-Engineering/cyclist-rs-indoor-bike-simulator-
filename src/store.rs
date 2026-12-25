@@ -113,7 +113,7 @@ pub fn routes_dir() -> PathBuf {
 }
 
 /// Percorsi inclusi nel pacchetto (sola lettura):
-/// Linux `/usr/share/rustcyclist/routes` (o `<exe>/../share/rustcyclist/routes`),
+/// Linux `/usr/share/cyclist-rs/routes` (o `<exe>/../share/cyclist-rs/routes`),
 /// Windows `<cartella del programma>\routes`. None se la cartella non esiste.
 pub fn system_routes_dir() -> Option<PathBuf> {
     let exe_dir = std::env::current_exe()
@@ -126,9 +126,9 @@ pub fn system_routes_dir() -> Option<PathBuf> {
         }
     } else {
         if let Some(d) = &exe_dir {
-            candidates.push(d.join("../share/rustcyclist/routes"));
+            candidates.push(d.join("../share/cyclist-rs/routes"));
         }
-        candidates.push(PathBuf::from("/usr/share/rustcyclist/routes"));
+        candidates.push(PathBuf::from("/usr/share/cyclist-rs/routes"));
     }
     candidates.into_iter().find(|p| p.is_dir())
 }

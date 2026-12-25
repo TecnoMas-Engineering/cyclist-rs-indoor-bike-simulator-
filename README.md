@@ -42,14 +42,14 @@ Open-source indoor cycling simulator written in Rust. Ride real-world routes wit
 Download the `.deb` package from the [Releases](https://github.com/tecnomas-engineering/cyclist-rs-racing-bike-simulator-/releases) page and install it:
 
 ```bash
-sudo apt install ./rustcyclist_*_amd64.deb
+sudo apt install ./cyclist-rs_*_amd64.deb
 ```
 
 `apt` also installs everything the program needs: `ffmpeg`, `bluez`, the graphics libraries and (as a recommended package) `gpsbabel`.
 
 The package also installs a **udev rule**, so the ANT+ stick works without root. After installing, unplug the stick and plug it back in.
 
-Start **Cyclist-rs** from the applications menu, or from the terminal with `rustcyclist`.
+Start **Cyclist-rs** from the applications menu, or from the terminal with `cyclist-rs`.
 
 ### Windows (experimental)
 
@@ -168,7 +168,7 @@ Your workouts are saved as JSON files, so you can back them up or share them. Yo
 | Configuration and profile | `~/.local/share/cyclist-rs/` | `%APPDATA%\cyclist-rs\` |
 | Your routes | `~/.local/share/cyclist-rs/routes/` | `%APPDATA%\cyclist-rs\routes\` |
 | Your workouts | `~/.local/share/cyclist-rs/workouts/` | `%APPDATA%\cyclist-rs\workouts\` |
-| Bundled routes (read-only) | `/usr/share/rustcyclist/routes/` | `<install folder>\routes\` |
+| Bundled routes (read-only) | `/usr/share/cyclist-rs/routes/` | `<install folder>\routes\` |
 
 On Linux, `XDG_DATA_HOME` is respected if set.
 
@@ -195,7 +195,7 @@ To build the `.deb` package:
 
 ```bash
 cargo install cargo-deb
-cargo deb        # -> target/debian/rustcyclist_<version>_amd64.deb
+cargo deb        # -> target/debian/cyclist-rs_<version>_amd64.deb
 ```
 
 Any `.rcx` files placed in `packaging/routes/` are included in the package.
@@ -209,7 +209,7 @@ Any `.rcx` files placed in `packaging/routes/` are included in the package.
    cargo build --release --target x86_64-pc-windows-msvc
    ```
 
-3. To run the program, `ffmpeg.exe` and `ffprobe.exe` must be next to `rustcyclist.exe` or in your `PATH`. `gpsbabel.exe` is only needed to import FIT files.
+3. To run the program, `ffmpeg.exe` and `ffprobe.exe` must be next to `cyclist-rs.exe` or in your `PATH`. `gpsbabel.exe` is only needed to import FIT files.
 
 To build the installer with [Inno Setup 6](https://jrsoftware.org/isinfo.php), first fill in `packaging\windows\deps\`:
 
@@ -222,7 +222,7 @@ To build the installer with [Inno Setup 6](https://jrsoftware.org/isinfo.php), f
 Then run:
 
 ```powershell
-ISCC packaging\windows\rustcyclist.iss   # -> target\installer\Cyclist-rs-<version>-setup.exe
+ISCC packaging\windows\cyclist-rs.iss   # -> target\installer\Cyclist-rs-<version>-setup.exe
 ```
 
 See also [`LEGGIMI-pacchetti.md`](LEGGIMI-pacchetti.md) (Italian).
