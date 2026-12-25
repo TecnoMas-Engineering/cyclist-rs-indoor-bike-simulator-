@@ -129,29 +129,7 @@ Dal menu di pausa puoi esportare la pedalata in **TCX**.
 
 I file FIT vengono convertiti in GPX con `gpsbabel`.
 
-### Formato `.rcx`
 
-Un file `.rcx` è un archivio ZIP che contiene:
-
-| File | Contenuto |
-|---|---|
-| `route.gpx` | traccia con quota |
-| `video.<ext>` | video (salvato senza compressione nello ZIP) |
-| `meta.json` | metadati |
-
-Esempio di `meta.json`:
-
-```json
-{
-  "format_version": 1,
-  "name": "Passo Pordoi",
-  "video_file": "video.mp4",
-  "video_start_km": 0.0,
-  "video_end_km": null,
-  "free": true,
-  "price": null
-}
-```
 
 ### Allenamenti personali
 
