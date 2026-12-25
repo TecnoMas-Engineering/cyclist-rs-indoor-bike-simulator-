@@ -8,8 +8,11 @@ Open-source indoor cycling simulator written in Rust. Ride real-world routes wit
 
 > Status: **Linux** tested · **Windows** experimental (not yet tested) · macOS not supported.
 
-<!-- Screenshot: replace with your own -->
-<!-- ![Cyclist-rs](docs/screenshot.png) -->
+![Cyclist-rs – riding a route with video](docs/screenshots/ride.png)
+
+| Start | Routes | Devices |
+|---|---|---|
+| ![Start](docs/screenshots/intro.png) | ![Routes](docs/screenshots/routes.png) | ![Devices](docs/screenshots/devices.png) |
 
 ---
 

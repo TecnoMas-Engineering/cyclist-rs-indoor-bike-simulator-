@@ -8,8 +8,11 @@ Simulatore di ciclismo indoor open source scritto in Rust. Pedala su percorsi re
 
 > Stato: **Linux** provato · **Windows** sperimentale (non ancora provato) · macOS non supportato.
 
-<!-- Screenshot: sostituisci con il tuo -->
-<!-- ![Cyclist-rs](docs/screenshot.png) -->
+![Cyclist-rs – pedalata su un percorso con video](docs/screenshots/ride.png)
+
+| Avvio | Percorsi | Dispositivi |
+|---|---|---|
+| ![Avvio](docs/screenshots/intro.png) | ![Percorsi](docs/screenshots/routes.png) | ![Dispositivi](docs/screenshots/devices.png) |
 
 ---
 
