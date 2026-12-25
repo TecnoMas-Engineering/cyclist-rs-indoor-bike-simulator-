@@ -61,5 +61,5 @@ assets = [
     ["packaging/linux/99-cyclist-ant.rules", "usr/lib/udev/rules.d/", "644"],
     ["README.md", "usr/share/doc/rustcyclist/", "644"],
     # percorsi inclusi (Passo Pordoi, Salita del Serra da Calci, ...)
-    ["packaging/routes/*.rcx", "usr/share/rustcyclist/routes/", "644"],
+    #["packaging/routes/*.rcx", "usr/share/rustcyclist/routes/", "644"],
 ]
