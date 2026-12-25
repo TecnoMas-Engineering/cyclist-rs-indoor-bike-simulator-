@@ -39,7 +39,7 @@ Simulatore di ciclismo indoor open source scritto in Rust. Pedala su percorsi re
 
 ### Linux (Debian, Ubuntu, Mint, KDE Neon…)
 
-Scarica il pacchetto `.deb` dalla pagina [Releases](https://github.com/tecnomas-engineering/cyclist-rs-racing-bike-simulator-/releases) e installalo:
+Scarica il pacchetto `.deb` dalla pagina [Releases](https://github.com/TecnoMas-Engineering/cyclist-rs-indoor-bike-simulator-/releases) e installalo:
 
 ```bash
 sudo apt install ./cyclist-rs_*_amd64.deb
@@ -53,7 +53,7 @@ Avvia **Cyclist-rs** dal menu delle applicazioni, oppure dal terminale con `cycl
 
 ### Windows (sperimentale)
 
-Scarica `Cyclist-rs-<versione>-setup.exe` dalla pagina [Releases](https://github.com/tecnomas-engineering/cyclist-rs-racing-bike-simulator-/releases) ed eseguilo.
+Scarica `Cyclist-rs-<versione>-setup.exe` dalla pagina [Releases](https://github.com/TecnoMas-Engineering/cyclist-rs-indoor-bike-simulator-/releases) ed eseguilo.
 
 L'installer contiene già `ffmpeg`, `ffprobe` e `gpsbabel`, quindi non devi installare nient'altro.
 
@@ -186,8 +186,8 @@ sudo apt install build-essential pkg-config libdbus-1-dev libusb-1.0-0-dev libud
 # dipendenze per l'esecuzione
 sudo apt install ffmpeg gpsbabel bluez
 
-git clone https://github.com/tecnomas-engineering/cyclist-rs-racing-bike-simulator-.git
-cd cyclist-rs-racing-bike-simulator-
+git clone https://github.com/TecnoMas-Engineering/cyclist-rs-indoor-bike-simulator-.git
+cd cyclist-rs-indoor-bike-simulator-
 cargo run --release
 ```
 
