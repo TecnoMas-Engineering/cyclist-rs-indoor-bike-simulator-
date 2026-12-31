@@ -2,7 +2,7 @@
 
 **English** | [Italiano](README.it.md)
 
-Open-source indoor cycling simulator written in Rust. Ride real-world routes with synchronized video, control your smart trainer (slope simulation and ERG mode) over Bluetooth LE (FTMS) and ANT+ (FE-C), train with structured workouts and export your rides to TCX.
+Open-source  indoor cycling simulator written in Rust. Ride real-world routes with synchronized video, control your smart trainer (slope simulation and ERG mode) over Bluetooth LE (FTMS) and ANT+ (FE-C), train with structured workouts and export your rides to TCX.
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
